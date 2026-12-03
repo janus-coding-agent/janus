@@ -1,0 +1,91 @@
+{
+  "updated": "2026-11-26",
+  "about": "Free models Janus routes between, best first. iq: Artificial Analysis index; ping: answered a \"hi\" in the last hours (ok, flaky, down).",
+  "models": [
+    {
+      "provider": "google",
+      "id": "gemini-flash-latest"
+    },
+    {
+      "provider": "cerebras",
+      "id": "qwen-3.8-27b"
+    },
+    {
+      "provider": "groq",
+      "id": "qwen/qwen3.8-27b"
+    },
+    {
+      "provider": "openrouter",
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "iq": 23.9,
+      "ping": "ok"
+    },
+    {
+      "provider": "google",
+      "id": "gemma-4-31b-it",
+      "iq": 22.7
+    },
+    {
+      "provider": "openrouter",
+      "id": "google/gemma-4-31b-it:free",
+      "iq": 22.7,
+      "ping": "down"
+    },
+    {
+      "provider": "openrouter",
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "iq": 20.4,
+      "ping": "ok"
+    },
+    {
+      "provider": "cerebras",
+      "id": "gpt-oss-120b"
+    },
+    {
+      "provider": "groq",
+      "id": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "openrouter",
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "iq": 20,
+      "ping": "flaky"
+    },
+    {
+      "provider": "openrouter",
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "iq": 16.3,
+      "ping": "ok"
+    },
+    {
+      "provider": "openrouter",
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "ping": "ok"
+    },
+    {
+      "provider": "openrouter",
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "ping": "ok"
+    },
+    {
+      "provider": "openrouter",
+      "id": "particle-ai/particle-1:free",
+      "ping": "flaky"
+    },
+    {
+      "provider": "openrouter",
+      "id": "inclusionai/ling-3.2-flash:free",
+      "ping": "down"
+    },
+    {
+      "provider": "openrouter",
+      "id": "liquid/lfm-3-1.7b:free",
+      "ping": "ok"
+    },
+    {
+      "provider": "openrouter",
+      "id": "recursive/flint-v1.0:free",
+      "ping": "ok"
+    }
+  ]
+}
